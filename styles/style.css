@@ -6,6 +6,8 @@ body {
 
   --text-color: #1c202b;
   --primary-btn-bg-color: #0a61f7;
+  --grey-color: #657085;
+  --white-color: #ffffff;
 }
 
 .header {
@@ -79,5 +81,49 @@ body {
 
 .header__button--primary {
   background-color: var(--primary-btn-bg-color);
-  color: #ffffff;
+  color: var(--white-color);
+}
+
+.hero {
+  background-image: url('../assets/images/hero-bg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 802px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero__container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero__content {
+  max-width: 576px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.hero__subtitle {
+  font-weight: 400;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1.8px;
+  color: var(--grey-color);
+}
+
+.hero__title {
+  font-size: 57px;
+  font-weight: 400;
+  color: var(--text-color);
+  margin: 16px 0 25px;
 }
