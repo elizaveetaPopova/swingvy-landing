@@ -14,7 +14,7 @@ body {
 }
 
 .header__container {
-  max-width: 1200px;
+  max-width: 1440px;
   margin: 0 auto;
   padding: 0 1rem;
   display: flex;
@@ -37,9 +37,24 @@ body {
   font-size: 14px;
   text-transform: uppercase;
   letter-spacing: 1.4px;
+  display: flex;
+  align-items: center;
+  font-family: Noto Sans, sans-serif;
 }
 
 .header__nav-toggle {
+  border: none;
+  background-color: transparent;
+  padding: 0;
+
+  gap: 4px;
+  cursor: pointer;
+}
+
+.header__nav-arrow img {
+  display: flex;
+  align-items: flex-end;
+  transform: translateY(2px);
 }
 
 .header__actions {
